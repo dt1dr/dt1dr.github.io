@@ -1,19 +1,19 @@
 ---
 permalink: /
 title: "Yifan Li"
-excerpt: "LLMs and retrieval for real-world systems data. MCS @ UIUC, previously HKUST."
-description: "Yifan Li — MCS student at UIUC. LLM applications, retrieval systems, graph ML. Seeking Summer 2027 internships."
+excerpt: "UIUC MCS student interested in reliable, large-scale software and AI systems, from AI infrastructure to agentic applications."
+description: "Yifan Li, UIUC MCS student seeking Summer 2027 internships in software engineering, AI infrastructure, or ML and agentic systems."
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I'm a first-year **Master of Computer Science (MCS)** student at **UIUC**, interested in building systems that apply LLMs and retrieval to real-world data. My recent work includes a nine-month Final Year Project on **LLM-based log analysis** at HKUST and an AI R&D internship at **China Telecom**, where I developed hybrid retrieval and RAG pipelines.
+I'm a first-year **Master of Computer Science (MCS)** student at **UIUC**, interested in building reliable, large-scale **software and AI systems**. My work bridges **AI infrastructure** and **agentic applications**—exploring how foundation models can be efficiently trained, orchestrated, retrieved from, and deployed in production.
 
-Before UIUC, I earned a BEng in Computer Science with an Extended Major in Artificial Intelligence from **HKUST** and spent a semester as an exchange student at **Purdue University**. At UIUC, I'm focusing on **machine learning systems**, particularly efficient inference and model serving.
+Prior to UIUC, I earned a BEng in Computer Science with an Extended Major in AI from **HKUST** and spent a semester as an exchange student at **Purdue University**. Along the way, I have built end-to-end systems across industry and research, including hybrid RAG pipelines during my R&D internship at **China Telecom** and an LLM-based log analysis platform for my undergraduate capstone project.
 
-I'm seeking **Summer 2027 internships** in applied ML, LLM engineering, or ML systems. See my [resume](/resume/) for more details, or feel free to reach out via the email in the sidebar.
+I'm actively seeking **Summer 2027 internships** in **AI Infrastructure**, **Software Engineering**, or **ML/Agentic Systems**.
 
 ## News
 
